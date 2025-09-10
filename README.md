@@ -2,6 +2,31 @@
 
 A comprehensive, aesthetic search interface for exploring Claude Code conversation transcripts. Features multi-faceted search capabilities, real-time analytics, and beautiful visualizations.
 
+## Screenshots
+
+<table>
+  <tr>
+    <td width="50%">
+      <img src="images/Screenshot from 2025-09-10 13-25-02.png" alt="Search Interface" width="100%"/>
+      <p align="center"><em>Advanced Search Interface</em></p>
+    </td>
+    <td width="50%">
+      <img src="images/Screenshot from 2025-09-10 13-25-10.png" alt="Analytics Dashboard" width="100%"/>
+      <p align="center"><em>Analytics Dashboard</em></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%">
+      <img src="images/Screenshot from 2025-09-10 13-25-16.png" alt="Search Results" width="100%"/>
+      <p align="center"><em>Search Results View</em></p>
+    </td>
+    <td width="50%">
+      <img src="images/Screenshot from 2025-09-10 13-25-23.png" alt="Visualizations" width="100%"/>
+      <p align="center"><em>Data Visualizations</em></p>
+    </td>
+  </tr>
+</table>
+
 ## Features
 
 ### 🔍 Advanced Search
