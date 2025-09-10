@@ -1,0 +1,14 @@
+# Claude Code Transcript Explorer Requirements
+
+# Core dependencies
+gradio>=4.0.0
+pandas>=2.0.0
+plotly>=5.0.0
+rapidfuzz>=3.0.0
+tqdm>=4.65.0
+
+# Optional dependencies for enhanced functionality
+# Uncomment if needed:
+# nltk>=3.8  # For advanced text processing
+# spacy>=3.5  # For NLP features
+# sentence-transformers>=2.2.0  # For semantic search
